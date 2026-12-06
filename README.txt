@@ -1,0 +1,1 @@
+Upload these four files together to your GitHub repository root: index.html, style.css, script.js, bestie.webp. No folders needed. Then Settings > Pages > Deploy from a branch > main > /(root) > Save.
